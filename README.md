@@ -8,7 +8,7 @@ Today I work where software, structured finance, security and operations meet.
 
 ```text
 origin   visual-basic / irc / self-hosted systems
-current  typescript / python / postgres / tailscale / gemini
+current  julia / typescript / python / postgres / tailscale / gemini
 focus    securitization / structured credit / private automation
 rule     automate the repetitive; audit the consequential
 ```
@@ -25,6 +25,18 @@ A typed Python toolkit for deterministic Brazilian financial math: B3 business
 days, Business/252, DI/CDI accumulation, dated cash-flow pricing, duration,
 convexity and yield solving. The implementation is source-referenced, tested
 across Python 3.11-3.14 and deliberately keeps market data outside the math core.
+
+### [bluequant-regime-lab](https://github.com/thayroncarlessi/bluequant-regime-lab)
+
+[![Julia CI](https://github.com/thayroncarlessi/bluequant-regime-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/thayroncarlessi/bluequant-regime-lab/actions/workflows/ci.yml)
+[![Julia 1.12](https://img.shields.io/badge/julia-1.12-9558B2.svg)](https://julialang.org/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f.svg)](https://github.com/thayroncarlessi/bluequant-regime-lab/blob/main/LICENSE)
+
+A reproducible Julia laboratory for weekly market-regime research using real
+FRED observations. It implements deterministic risk metrics, observable regimes,
+empirical Markov transitions and expanding-window validation without look-ahead.
+The frozen study preserves its negative result: the model did not beat naive
+regime persistence, so future experiments have an honest benchmark to clear.
 
 ## Systems in progress
 
@@ -68,6 +80,7 @@ A private macOS/Linux bootstrap built around Homebrew, chezmoi, mise and explici
 |---|---|
 | Product | TypeScript, React, Next.js |
 | Services | Python, FastAPI, Node.js |
+| Quantitative research | Julia, DataFrames, Pluto, Quarto, walk-forward validation |
 | Data | PostgreSQL, SQLite |
 | AI | Gemini API, retrieval pipelines, structured extraction |
 | Infrastructure | Linux, macOS, Tailscale, Cloudflare, PM2, launchd |
