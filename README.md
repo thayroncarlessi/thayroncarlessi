@@ -1,15 +1,15 @@
 # Thayron Carlessi
 
-`financial infrastructure` · `automation` · `AI systems`
+`brazilian fixed income / bonds` · `financial infrastructure` · `AI systems`
 
 I started writing Visual Basic at 13 and later kept IRC networks in order as an IRCOp. I never really stopped building systems; the systems just became more consequential.
 
-Today I work where software, structured finance, security and operations meet.
+Today I work where software, structured finance, security and operations meet. I specialize in Brazilian fixed income and bonds, including CDI-linked instruments, cash-flow pricing, yield, duration, convexity, securitization and structured credit.
 
 ```text
 origin   visual-basic / irc / self-hosted systems
 current  julia / typescript / python / postgres / tailscale / gemini
-focus    securitization / structured credit / private automation
+focus    brazilian fixed income / bonds / securitization / structured credit
 rule     automate the repetitive; audit the consequential
 ```
 
