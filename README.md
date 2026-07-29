@@ -1,93 +1,88 @@
+<div align="center">
+
 # Thayron Carlessi
 
-`brazilian fixed income / bonds` · `financial infrastructure` · `AI systems`
+### Financial infrastructure · Brazilian fixed income · Quantitative systems
 
-I started writing Visual Basic at 13 and later kept IRC networks in order as an IRCOp. I never really stopped building systems; the systems just became more consequential.
+I build auditable software for financial decisions — from deterministic pricing
+primitives to probabilistic market research and operational automation.
 
-Today I work where software, structured finance, security and operations meet. I specialize in Brazilian fixed income and bonds, including CDI-linked instruments, cash-flow pricing, yield, duration, convexity, securitization and structured credit.
+[![Vantti](https://img.shields.io/badge/Vantti-website-111827?style=flat-square)](https://vantti.com.br)
+[![GitHub](https://img.shields.io/badge/GitHub-vantti--finance-181717?style=flat-square&logo=github)](https://github.com/vantti-finance)
+[![X](https://img.shields.io/badge/X-@thayroncarlessi-000000?style=flat-square&logo=x)](https://x.com/thayroncarlessi)
 
-```text
-origin   visual-basic / irc / self-hosted systems
-current  julia / typescript / python / postgres / tailscale / gemini
-focus    brazilian fixed income / bonds / securitization / structured credit
-rule     automate the repetitive; audit the consequential
-```
+</div>
 
-## Open source
+---
 
-### [finmath-br](https://github.com/thayroncarlessi/finmath-br)
+## What I build
 
-[![CI](https://github.com/thayroncarlessi/finmath-br/actions/workflows/ci.yml/badge.svg)](https://github.com/thayroncarlessi/finmath-br/actions/workflows/ci.yml)
-[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB.svg)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f.svg)](https://github.com/thayroncarlessi/finmath-br/blob/main/LICENSE)
+- **Financial engines** for Brazilian fixed income, cash-flow pricing and risk.
+- **Quantitative research** with explicit assumptions, reproducible experiments
+  and walk-forward validation.
+- **Operational systems** that turn fragmented financial processes into
+  controlled workflows and traceable decisions.
+- **AI-assisted automation** with human approval where financial or legal
+  consequences matter.
 
-A typed Python toolkit for deterministic Brazilian financial math: B3 business
-days, Business/252, DI/CDI accumulation, dated cash-flow pricing, duration,
-convexity and yield solving. The implementation is source-referenced, tested
-across Python 3.11-3.14 and deliberately keeps market data outside the math core.
+## Selected work
 
-### [bluequant-regime-lab](https://github.com/thayroncarlessi/bluequant-regime-lab)
+| Project | What it demonstrates | Stack |
+|---|---|---|
+| **[finmath-br](https://github.com/thayroncarlessi/finmath-br)** | Deterministic Brazilian financial math: B3 business days, Business/252, DI/CDI accumulation, pricing, yield, duration and convexity. | Python |
+| **[fixed-income-quant](https://github.com/thayroncarlessi/fixed-income-quant)** | Benchmark-relative analytics and risk-aware market-making research for Brazilian fixed income. | Python · Julia |
+| **[market-scenario-lab](https://github.com/thayroncarlessi/market-scenario-lab)** | Probabilistic scenarios with regression, Monte Carlo, block bootstrap, regime switching and strict walk-forward validation. | Python · Julia |
+| **[bluequant-regime-lab](https://github.com/thayroncarlessi/bluequant-regime-lab)** | Reproducible regime research that preserves its negative result and gives future models an honest benchmark to beat. | Julia · Pluto |
 
-[![Julia CI](https://github.com/thayroncarlessi/bluequant-regime-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/thayroncarlessi/bluequant-regime-lab/actions/workflows/ci.yml)
-[![Julia 1.12](https://img.shields.io/badge/julia-1.12-9558B2.svg)](https://julialang.org/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f.svg)](https://github.com/thayroncarlessi/bluequant-regime-lab/blob/main/LICENSE)
-
-A reproducible Julia laboratory for weekly market-regime research using real
-FRED observations. It implements deterministic risk metrics, observable regimes,
-empirical Markov transitions and expanding-window validation without look-ahead.
-The frozen study preserves its negative result: the model did not beat naive
-regime persistence, so future experiments have an honest benchmark to clear.
+<p>
+  <a href="https://github.com/thayroncarlessi/finmath-br/actions/workflows/ci.yml"><img alt="finmath-br CI" src="https://github.com/thayroncarlessi/finmath-br/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/thayroncarlessi/fixed-income-quant/actions/workflows/ci.yml"><img alt="fixed-income-quant CI" src="https://github.com/thayroncarlessi/fixed-income-quant/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/thayroncarlessi/market-scenario-lab/actions/workflows/ci.yml"><img alt="market-scenario-lab CI" src="https://github.com/thayroncarlessi/market-scenario-lab/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/thayroncarlessi/bluequant-regime-lab/actions/workflows/ci.yml"><img alt="bluequant-regime-lab CI" src="https://github.com/thayroncarlessi/bluequant-regime-lab/actions/workflows/ci.yml/badge.svg"></a>
+</p>
 
 ## Systems in progress
 
-### Vantti OS
+**Vantti OS** is an operational cockpit for financial structuring: pipeline,
+companies, documents, decisions, calendars and AI-assisted workflows.
 
-An operational cockpit for financial structuring: pipeline, companies, documents, decisions, calendars and AI-assisted workflows.
+**Annie** is a personal agent connecting messaging, calendars and scheduled
+briefings, designed to move from a local macOS environment to Linux when uptime
+becomes the constraint.
 
 ```text
-┌─────────────────────────────────────────────────────────────┐
-│                         Vantti OS                           │
-├──────────────┬──────────────┬──────────────┬────────────────┤
-│  Operations  │  Documents   │  Decisions   │  Intelligence  │
-└──────┬───────┴──────┬───────┴──────┬───────┴───────┬────────┘
-       │              │              │               │
-   Next.js        PostgreSQL    Google Workspace   Gemini
-       └──────────────┴──────────────┴───────────────┘
-                              │
-                        Annie / Telegram
+Financial domain knowledge
+          ↓
+Explicit models and data
+          ↓
+Reproducible software
+          ↓
+Controlled workflows
+          ↓
+Auditable decisions
 ```
 
-### Annie
+## Engineering principles
 
-A personal agent that already connects Telegram, Gemini, Google Calendar and scheduled briefings. The current version runs locally on macOS and is designed to move cleanly to Linux when uptime becomes the constraint.
-
-### Reproducible workstation
-
-A private macOS/Linux bootstrap built around Homebrew, chezmoi, mise and explicit runtime versions. A new machine should be a restore operation, not an archaeology project.
-
-## Engineering stance
-
-- Security keys over SMS.
-- Private networks over exposed administrative surfaces.
-- Boring primitives over accidental complexity.
-- Explicit audit trails over silent automation.
-- Portable environments over snowflake laptops.
-- Human approval wherever software can create financial or legal consequences.
+```text
+automate the repetitive   ·   audit the consequential
+boring primitives         ·   explicit assumptions
+portable environments     ·   reproducible results
+private by default        ·   human approval at critical boundaries
+```
 
 ## Working stack
 
-| Layer | Tools |
-|---|---|
-| Product | TypeScript, React, Next.js |
-| Services | Python, FastAPI, Node.js |
-| Quantitative research | Julia, DataFrames, Pluto, Quarto, walk-forward validation |
-| Data | PostgreSQL, SQLite |
-| AI | Gemini API, retrieval pipelines, structured extraction |
-| Infrastructure | Linux, macOS, Tailscale, Cloudflare, PM2, launchd |
-| Tooling | GitHub Actions, uv, mise, chezmoi, Bitwarden, YubiKey |
+`Python` `Julia` `TypeScript` `PostgreSQL` `FastAPI` `Next.js` `Pluto`
+`GitHub Actions` `Linux` `macOS` `Tailscale`
 
-## Current direction
+---
 
-Building software that turns fragmented financial operations into explicit data, controlled workflows and decisions that can be traced back to their source.
+<div align="center">
 
+Building financial systems that can explain how they reached an answer.
+
+[vantti.com.br](https://vantti.com.br) ·
 [Vantti on GitHub](https://github.com/vantti-finance)
+
+</div>
