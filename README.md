@@ -1,93 +1,32 @@
 # Thayron Carlessi
 
-`brazilian fixed income / bonds` · `financial infrastructure` · `AI systems`
+**Brazilian fixed income · Financial infrastructure · Applied AI**
 
-I started writing Visual Basic at 13 and later kept IRC networks in order as an IRCOp. I never really stopped building systems; the systems just became more consequential.
+I build software for pricing bonds, measuring risk and running financial operations in Brazil. I started with Visual Basic at 13 and later operated IRC networks. These days I spend most of my time on a familiar problem — making sure a result can be reproduced and explained.
 
-Today I work where software, structured finance, security and operations meet. I specialize in Brazilian fixed income and bonds, including CDI-linked instruments, cash-flow pricing, yield, duration, convexity, securitization and structured credit.
+[Personal site](https://thayroncarlessi.github.io/) · [Lend Capital](https://lendcapital.com.br/) · [Forziere](https://forziere.com.br/) · [Amplisa](https://amplisa.com/) · [BlueQuant](https://bluequant.com.br/)
 
-```text
-origin   visual-basic / irc / self-hosted systems
-current  julia / typescript / python / postgres / tailscale / gemini
-focus    brazilian fixed income / bonds / securitization / structured credit
-rule     automate the repetitive; audit the consequential
-```
+## Selected open source
 
-## Open source
+| Repository | Research question | Language |
+| :-- | :-- | :-- |
+| [finmath-br](https://github.com/thayroncarlessi/finmath-br) | How do business days, DI accrual and dated cash flows affect bond pricing in Brazil? | Python |
+| [fixed-income-quant](https://github.com/thayroncarlessi/fixed-income-quant) | How do changes in yield affect prices and interest rate exposure? | Python |
+| [market-scenario-lab](https://github.com/thayroncarlessi/market-scenario-lab) | How do market scenarios hold up in walk-forward tests? | Python |
+| [bluequant-regime-lab](https://github.com/thayroncarlessi/bluequant-regime-lab) | Can a Markov model predict weekly regimes better than simple persistence? | Julia |
 
-### [finmath-br](https://github.com/thayroncarlessi/finmath-br)
+One result worth keeping is the [regime study](https://github.com/thayroncarlessi/bluequant-regime-lab). On its frozen sample, the model failed to beat the assumption that next week would look like this week. That baseline now sets the bar for the next experiment.
 
-[![CI](https://github.com/thayroncarlessi/finmath-br/actions/workflows/ci.yml/badge.svg)](https://github.com/thayroncarlessi/finmath-br/actions/workflows/ci.yml)
-[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB.svg)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f.svg)](https://github.com/thayroncarlessi/finmath-br/blob/main/LICENSE)
+## Systems I build
 
-A typed Python toolkit for deterministic Brazilian financial math: B3 business
-days, Business/252, DI/CDI accumulation, dated cash-flow pricing, duration,
-convexity and yield solving. The implementation is source-referenced, tested
-across Python 3.11-3.14 and deliberately keeps market data outside the math core.
+**BlueQuant Terminal** brings cross-market monitoring, sovereign risk and quantitative research into a native macOS workspace. **Annie** coordinates research, scheduled reports and delivery across macOS and Linux. Financial decisions stay with the human reviewer.
 
-### [bluequant-regime-lab](https://github.com/thayroncarlessi/bluequant-regime-lab)
+At [Vantti](https://github.com/vantti-finance) I work on structured credit workflows, from documents and calendars to recorded decisions.
 
-[![Julia CI](https://github.com/thayroncarlessi/bluequant-regime-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/thayroncarlessi/bluequant-regime-lab/actions/workflows/ci.yml)
-[![Julia 1.12](https://img.shields.io/badge/julia-1.12-9558B2.svg)](https://julialang.org/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f.svg)](https://github.com/thayroncarlessi/bluequant-regime-lab/blob/main/LICENSE)
+## Engineering practice
 
-A reproducible Julia laboratory for weekly market-regime research using real
-FRED observations. It implements deterministic risk metrics, observable regimes,
-empirical Markov transitions and expanding-window validation without look-ahead.
-The frozen study preserves its negative result: the model did not beat naive
-regime persistence, so future experiments have an honest benchmark to clear.
+I keep pricing logic separate from market data, evaluate models on later periods and publish reproducible examples. Private systems use versioned releases, isolated tests and recovery checks.
 
-## Systems in progress
-
-### Vantti OS
-
-An operational cockpit for financial structuring: pipeline, companies, documents, decisions, calendars and AI-assisted workflows.
-
-```text
-┌─────────────────────────────────────────────────────────────┐
-│                         Vantti OS                           │
-├──────────────┬──────────────┬──────────────┬────────────────┤
-│  Operations  │  Documents   │  Decisions   │  Intelligence  │
-└──────┬───────┴──────┬───────┴──────┬───────┴───────┬────────┘
-       │              │              │               │
-   Next.js        PostgreSQL    Google Workspace   Gemini
-       └──────────────┴──────────────┴───────────────┘
-                              │
-                        Annie / Telegram
-```
-
-### Annie
-
-A personal agent that already connects Telegram, Gemini, Google Calendar and scheduled briefings. The current version runs locally on macOS and is designed to move cleanly to Linux when uptime becomes the constraint.
-
-### Reproducible workstation
-
-A private macOS/Linux bootstrap built around Homebrew, chezmoi, mise and explicit runtime versions. A new machine should be a restore operation, not an archaeology project.
-
-## Engineering stance
-
-- Security keys over SMS.
-- Private networks over exposed administrative surfaces.
-- Boring primitives over accidental complexity.
-- Explicit audit trails over silent automation.
-- Portable environments over snowflake laptops.
-- Human approval wherever software can create financial or legal consequences.
-
-## Working stack
-
-| Layer | Tools |
-|---|---|
-| Product | TypeScript, React, Next.js |
-| Services | Python, FastAPI, Node.js |
-| Quantitative research | Julia, DataFrames, Pluto, Quarto, walk-forward validation |
-| Data | PostgreSQL, SQLite |
-| AI | Gemini API, retrieval pipelines, structured extraction |
-| Infrastructure | Linux, macOS, Tailscale, Cloudflare, PM2, launchd |
-| Tooling | GitHub Actions, uv, mise, chezmoi, Bitwarden, YubiKey |
-
-## Current direction
-
-Building software that turns fragmented financial operations into explicit data, controlled workflows and decisions that can be traced back to their source.
-
-[Vantti on GitHub](https://github.com/vantti-finance)
+**Research** Python · Julia · SQL<br>
+**Products** Swift · TypeScript · React · FastAPI<br>
+**Operations** PostgreSQL · Linux · macOS · GitHub Actions
